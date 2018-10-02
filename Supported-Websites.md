@@ -11,3 +11,9 @@ Version 1.0.0 supported websites:
 [Torob.com](https://torob.com/)
 
 [Snappfood.ir](https://snappfood.ir/)
+
+Version 1.1.1 supported websites:
+
+[Modiseh.com](https://Modiseh.com)
+
+[Digistyle.com](https://digistyle.com)
